@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Grade 10 Classmates System</title>
+
+    <link rel="stylesheet" href="https://pyscript.net/latest/pyscript.css" />
+    <script defer src="https://pyscript.net/latest/pyscript.js"></script>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f8ff;
+            text-align: center;
+        }
+
+        h1 {
+            color: #1e3a8a;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        }
+
+        h3 {
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        }
+
+        input {
+            padding: 8px;
+            width: 200px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            padding: 8px 15px;
+            margin: 5px;
+            border-radius: 5px;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        #addBtn {
+            background-color: #22c55e;
+            color: white;
+        }
+
+        #showBtn {
+            background-color: #3b82f6;
+            color: white;
+        }
+
+        #output {
+            margin: 20px auto;
+            padding: 15px;
+            width: 60%;
+            background-color: white;
+            border: 2px solid #3b82f6;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            text-align: left;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Classmates System</h1>
+
+    <h3>Add New Classmate</h3>
+
+    <input type="text" id="name" placeholder="Enter name"><br><br>
+    <input type="text" id="section" placeholder="Enter section"><br><br>
+    <input type="text" id="favorite_subject" placeholder="Enter favorite subject"><br><br>
+
+    <button id="addBtn">Add Classmate</button>
+    <button id="showBtn">Show List</button>
+
+    <hr>
+
+    <h3>Classmate List</h3>
+    <div id="output"></div>
+
+    <py-script src="main.py"></py-script>
+
+</body>
+</html>
